@@ -35,7 +35,8 @@ Prices respond to several overlapping forces:
    - **Rumors** move the market price on speculation—even if the underlying business has not changed.
 3. **Company reports:** Periodic reports update the market on how each company is actually doing in plain words.
 4. **In-world activity:** Real player actions in the world—farming, mining, brewing, fishing, raiding, and more—feed into the corresponding companies' performance.
-5. **Stock splits & reverse splits:** If a stock climbs very high or falls very low, it may split (5-for-1) or merge (1-for-5). Your shares, open orders, and price alerts adjust automatically.
+5. **Stock splits & reverse splits:** If a stock climbs very high or falls very low, it may split (5-for-1) or merge (1-for-5). Your shares and price alerts adjust automatically, and waiting orders are cancelled.
+6. **Creditor watch, bankruptcy & restructuring:** If a villager-run stock falls deeply from where it started, it goes on **creditor watch** (announced in the News and shown on its **About** page). If its underlying value collapses further, it files for **bankruptcy** at midnight: waiting orders are cancelled, longs and shorts are settled at liquidation value, and after **7 in-game days** off the board the company relists fresh at its starting price.
 
 ## Rankings & Trophies
 

@@ -12,9 +12,9 @@ Install **Emerald Street** on **both the server and every client**.
 Everything on the exchange starts at a **Trading Terminal**. Craft one at a crafting table:
 
 ```
-I G I     I = Iron Ingot, G = Glass Pane
+B G B     B = Gold Ingot, G = Glass Pane
 E R E     E = Emerald, R = Redstone Dust
-I I I
+W W W     W = Any Planks
 ```
 
 You can also use any Trading Terminal already placed in a **village Exchange** (found in plains, desert, savanna, taiga, and snowy villages).

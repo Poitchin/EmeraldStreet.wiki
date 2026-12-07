@@ -20,7 +20,7 @@ Each business type has its own rhythm and operating decisions:
   - Read **weekly reviews**, which become more accurate over time as your staff work together.
   - Use **internal role transfers** to move someone into a better-fitting role (subject to a short cooldown).
 - **Managers' advice:** Most business types can employ a manager who offers advice on operating decisions—though not every manager's judgment is equally sharp.
-- **Morale & raises:** Pay wages on time and watch how your staff feel. Ignore a raise request and it counts as a refusal; push morale too low and staff may walk out (with half severance).
+- **Morale, bonuses & raises:** Pay wages on time and watch how your staff feel—the Staff tab explains what is dragging morale down. You can pay a one-off bonus (7 days' pay from the vault, on a 28-day cooldown) to lift spirits and top up a worker's savings without permanently raising payroll. Ignore a raise request and it counts as a refusal; push morale too low and staff may walk out (with half severance).
 
 ## Poaching, Strikes & Scandals
 

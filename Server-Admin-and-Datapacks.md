@@ -59,6 +59,8 @@ Emerald Street loads its market content from datapacks under `data/<namespace>/e
 }
 ```
 
+> **Note:** `start_price` must be between `0.25` and `500` emeralds so pre-split prices stay well above `0.01` and market depth stays tradable even if the stock approaches bankruptcy.
+
 ### Example: Luxury (`data/mypack/emeraldstreet/luxury/suit.json`)
 
 ```json

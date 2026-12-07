@@ -8,9 +8,9 @@ Emerald Street brings the market out of menus and into your Minecraft builds and
 Your gateway to the exchange—and its screen updates live in the world to reflect the market.
 
 ```
-I G I     I = Iron Ingot, G = Glass Pane
+B G B     B = Gold Ingot, G = Glass Pane
 E R E     E = Emerald, R = Redstone Dust
-I I I
+W W W     W = Any Planks
 ```
 
 ### Ticker Tape (crafts 3)
