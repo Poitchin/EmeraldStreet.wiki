@@ -21,11 +21,11 @@ You can also use any Trading Terminal already placed in a **village Exchange** (
 
 ## Your First Five Minutes
 
-1. **Open the Terminal:** Right-click a Trading Terminal. On your first visit, a short in-game **Prospectus** walks through the basics.
+1. **Open the Terminal:** Right-click a Trading Terminal. On your first visit you're shown the Exchange's account agreement. Scroll to the end and agree to it to open your account, then a short in-game **Prospectus** walks through the basics.
 2. **Deposit emeralds:** Open the **Bank** app and deposit emeralds from your inventory into your exchange account. (You can withdraw them back as physical emeralds whenever you have withdrawable cash.)
 3. **Browse the Market:** Open the **Market** app to see the 15 villager-run companies, their live prices, charts, and recent headlines. Click a stock to view its details and **About** page.
 4. **Place a trade:** Buy a few shares of a company you like—say, `CROP` (*Farmers' Co-op*)—or check the **News** app to see what is moving the market today.
-5. **Keep an eye on your Inbox:** Important notices (filled orders, dividends, tax bills, company updates) arrive as toasts and are filed in your Terminal's **Inbox** rather than cluttering chat.
+5. **Keep an eye on your Inbox:** Important notices (filled orders, dividends, tax bills, company updates) show at the foot of the Terminal's screen, now or when you next open it, and are always filed in its **Inbox** rather than cluttering chat.
 
 ## Where to Go Next
 

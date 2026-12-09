@@ -9,3 +9,4 @@
 - [The Ministry, Taxes & Loans](The-Ministry-Taxes-and-Loans)
 - [World, Villages & Blocks](World-Villages-and-Blocks)
 - [Server Admin & Datapacks](Server-Admin-and-Datapacks)
+- [Mod & Datapack Support](Mod-and-Datapack-Support)

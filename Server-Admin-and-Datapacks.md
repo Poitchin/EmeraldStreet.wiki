@@ -17,7 +17,7 @@ All commands under `/emeraldstreet` require gamemaster / operator permission (le
 - `/emeraldstreet ledger` — Print the exchange ledger and audit summary.
 - `/emeraldstreet activity` — Print pending in-world activity per stock.
 - `/emeraldstreet luxuries` — List all loaded Shop luxuries, prices, and editions.
-- `/emeraldstreet event <id>` — Trigger a market event headline.
+- `/emeraldstreet event <id> [ticker]` — Trigger a market event headline (pass a ticker for generic template events).
 - `/emeraldstreet story start <id>` / `/emeraldstreet story end <id> [ending]` — Start or resolve a market story.
 - `/emeraldstreet report <ticker>` — Trigger a company report immediately.
 - `/emeraldstreet advance <hours>` — Advance market time by 1 to 2400 market hours.
@@ -31,7 +31,7 @@ All commands under `/emeraldstreet` require gamemaster / operator permission (le
 
 ## Datapack Customization
 
-Emerald Street loads its market content from datapacks under `data/<namespace>/emeraldstreet/`:
+Emerald Street loads its market content from datapacks under `data/<namespace>/emeraldstreet/`. For the full pack-author guide—including `requires_mod`, event templates, safe tuning ranges, and overriding shipped mod packs—see [Mod & Datapack Support](Mod-and-Datapack-Support).
 
 | Folder | What it defines |
 | :--- | :--- |
