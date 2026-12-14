@@ -51,7 +51,7 @@ Emerald Street loads its market content from datapacks under `data/<namespace>/e
   "volatility": 0.01,
   "beta": 0.5,
   "activity_target": 32,
-  "dividend": 0.005,
+  "dividend": 0.007,
   "activity": [
     { "stat": "mined", "target": "minecraft:wheat", "weight": 1 },
     { "stat": "mined", "target": "minecraft:carrots", "weight": 1 }

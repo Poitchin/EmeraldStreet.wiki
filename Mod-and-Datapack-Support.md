@@ -57,10 +57,10 @@ To disable or replace any shipped company, event, or story, place a file at the 
 | `ticker` | `[A-Z0-9]{1,6}` | 3–5 uppercase letters | Must be unique across all loaded companies |
 | `name` | 1–128 chars | Plain name or lang key | Plain strings work as-is if no lang entry exists |
 | `start_price` | `0.25` – `500.0` | `4.0` – `60.0` | Emeralds per share; keeps splits and depth healthy |
-| `volatility` | `0.0` – `0.2` | `0.010` – `0.035` | Hourly noise: `<0.013` sleepy, `<0.018` steady, `<0.03` lively, else reckless |
+| `volatility` | `0.0` – `0.2` | `0.010` – `0.030` | Hourly noise: `<0.013` sleepy, `<0.018` steady, `<0.03` lively, else reckless |
 | `beta` | `-5.0` – `5.0` | `0.2` – `2.0` | Sensitivity to bull/bear regimes and market-wide news |
 | `activity_target` | `> 0` | `4` – `64` | Weighted player activity per hour for half of max boost |
-| `dividend` | `0.0` – `0.02` | `0.0` – `0.005` | Weekly yield; keep low (`0`–`0.0015`) on volatile stocks |
+| `dividend` | `0.0` – `0.02` | `0.0` – `0.007` | Weekly yield; keep low (`0`–`0.00225`) on volatile stocks |
 | `activity` | 0–16 entries | 1–6 entries | Each entry: `stat`, `target` (ID or `#tag`, ≤128 chars), `weight` (`> 0`) |
 | `enabled` | boolean | `true` | Set `false` to remove a shipped stock |
 
@@ -72,7 +72,7 @@ To disable or replace any shipped company, event, or story, place a file at the 
 | :--- | :--- | :--- | :--- |
 | `ticker` | `[A-Z0-9]{1,6}` or omitted | Company ticker | Omit for market-wide news (or when `template: true`) |
 | `template` | boolean (default `false`) | `true` for generic events | Cannot set `ticker` or `also` |
-| `magnitude` | `-0.6` – `0.6` | `±0.12` – `±0.35` | Log fair-value move before random scaling |
+| `magnitude` | `-0.6` – `0.6` | `±0.11` – `±0.27` | Log fair-value move before random scaling; keep each company's events roughly balanced around zero |
 | `headline` | 1–256 chars (optional) | Plain fallback text | Shown when no lang key exists; templates must contain `%company%` |
 | `wordings` | `1` – `8` (default `1`) | `1` or `3` | Lang keys `emeraldstreet.news.<id>`, `.1`, `.2`, ... |
 | `also` | 0–3 links, `\|share\| <= 1` | 0–1 link, `\|share\| <= 0.5` | Knock-on effect on another company; negative helps rivals |
@@ -98,7 +98,7 @@ Packs can also add their own templates:
 | Field | Hard limit | Safe tuning range | Notes |
 | :--- | :--- | :--- | :--- |
 | `ticker` | `[A-Z0-9]{1,6}` or omitted | Company ticker | One open story per company at a time |
-| `opening` | `-0.6` – `0.6` | `±0.03` – `±0.06` | Small initial lean; big moves belong in the endings |
+| `opening` | `-0.6` – `0.6` | `±0.01` – `±0.04` | Small initial lean; big moves belong in the endings |
 | `days` | `[min, max]`, `1` – `14` | `[2, 4]` or `[2, 5]` | Game days until verdict |
 | `endings` | 2–4 entries | 2 entries | Weighted outcomes; keep expected total within `±0.10` so openings aren't tips |
 
