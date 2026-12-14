@@ -48,7 +48,7 @@ Emerald Street loads its market content from datapacks under `data/<namespace>/e
   "ticker": "CROP",
   "name": "emeraldstreet.company.crop",
   "start_price": 4.0,
-  "volatility": 0.01,
+  "volatility": 0.005,
   "beta": 0.5,
   "activity_target": 32,
   "dividend": 0.007,

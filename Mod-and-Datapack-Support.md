@@ -57,7 +57,7 @@ To disable or replace any shipped company, event, or story, place a file at the 
 | `ticker` | `[A-Z0-9]{1,6}` | 3–5 uppercase letters | Must be unique across all loaded companies |
 | `name` | 1–128 chars | Plain name or lang key | Plain strings work as-is if no lang entry exists |
 | `start_price` | `0.25` – `500.0` | `4.0` – `60.0` | Emeralds per share; keeps splits and depth healthy |
-| `volatility` | `0.0` – `0.2` | `0.010` – `0.030` | Hourly noise: `<0.013` sleepy, `<0.018` steady, `<0.03` lively, else reckless |
+| `volatility` | `0.0` – `0.2` | `0.005` – `0.030` | Hourly noise: `<0.007` sleepy, `<0.0095` steady, `<0.03` lively, else reckless. Up to about `0.01` it snaps back toward fair value; beyond that part of it lasts, so a lively stock's dips can keep going. Past about `0.04` it swings no further |
 | `beta` | `-5.0` – `5.0` | `0.2` – `2.0` | Sensitivity to bull/bear regimes and market-wide news |
 | `activity_target` | `> 0` | `4` – `64` | Weighted player activity per hour for half of max boost |
 | `dividend` | `0.0` – `0.02` | `0.0` – `0.007` | Weekly yield; keep low (`0`–`0.00225`) on volatile stocks |
